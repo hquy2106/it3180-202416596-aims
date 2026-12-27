@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-27
+### Fixed
+- `search_by_title()` không phân biệt chữ hoa/thường khi tìm kiếm tiêu đề (#21).
+
 ## [1.0.0] - 2026-12-27
 ### Added
 - `Cart.print_cart()` hiển thị chi tiết giỏ hàng và xử lý trường hợp giỏ hàng trống.
