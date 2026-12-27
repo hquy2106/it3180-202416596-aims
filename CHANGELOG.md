@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 ### Added
 - `Cart.sort_by_title()` và `Cart.sort_by_cost()` sắp xếp đĩa DVD trong giỏ hàng.
+- `aims.search.search_by_category()` tìm kiếm đĩa DVD theo thể loại.
 
 ## [1.0.0] - 2026-12-27
 ### Added
