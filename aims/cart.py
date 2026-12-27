@@ -31,6 +31,12 @@ class Cart:
             raise ValueError("Discount percent must be between 0 and 100")
         return self.total_cost() * (1 - percent / 100)
 
+    def sort_by_title(self):
+        return sorted(self.items, key=lambda dvd: (dvd.title.lower(), -dvd.cost))
+
+    def sort_by_cost(self):
+        return sorted(self.items, key=lambda dvd: (-dvd.cost, dvd.title.lower()))
+
     def print_cart(self):
         if not self.items:
             print("The cart is empty")
